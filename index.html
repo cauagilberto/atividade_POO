@@ -1,1 +1,27 @@
-asds 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="bd">Parquímetro</h1>
+    <p id="instru">Insira um valor referente ao tempo que deseja permanecer</p>
+    <section class="bd">
+        <h3>Tabela de preços:</h3>
+        <ul>
+            <li class="bd">R$ 1,00 = 30 minutos</li>
+            <li class="bd">R$ 1,75 = 60 minutos</li>
+            <li class="bd">R$ 3,00 = 120 minutos</li>
+        </ul>
+    </section>
+    
+    <input class="bd" type="number" id="valor" placeholder="Valor em R$"><br>
+    <button class="bd" onclick="parquimetro.calcularTempo()">Calcular</button><br>
+    <p class="bd" id="resultado"></p>
+
+</body>
+</html>
